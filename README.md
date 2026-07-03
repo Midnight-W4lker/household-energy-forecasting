@@ -1,5 +1,7 @@
 # Household Energy Consumption Forecasting
 
+**Live project:** https://household-energy-forecasting-three.vercel.app
+
 Forecast hourly household Global Active Power for the next 24 hours using ARIMA,
 Prophet, and XGBoost under identical expanding-window backtests.
 
